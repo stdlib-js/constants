@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-16)
+## Unreleased (2026-12-22)
 
 <section class="bug-fixes">
 
@@ -34,6 +34,7 @@ A total of 2 issues were closed in this release:
 
 <details>
 
+-   [`0cc0a2b`](https://github.com/stdlib-js/stdlib/commit/0cc0a2b045250f9949f9f4be477356596afadf80) - **docs:** improve doctests for complex number instances in `constants/complex64/zero` [(#17735)](https://github.com/stdlib-js/stdlib/pull/17735) _(by Aftab Alam)_
 -   [`942eaea`](https://github.com/stdlib-js/stdlib/commit/942eaea758b25b61bf3bc69f591f94ec590f8c3e) - **chore:** clean-up [(#16745)](https://github.com/stdlib-js/stdlib/pull/16745) _(by Philipp Burckhardt)_
 -   [`78ad2fa`](https://github.com/stdlib-js/stdlib/commit/78ad2fa5dbb12ce808dec93197d5343745ff91b8) - **docs:** normalize trailing newlines in REPL help texts [(#16420)](https://github.com/stdlib-js/stdlib/pull/16420) _(by Philipp Burckhardt)_
 -   [`fef28cc`](https://github.com/stdlib-js/stdlib/commit/fef28cc62d12992a883f8d85de099677447fe1d3) - **docs:** add missing `@see` tags [(#16474)](https://github.com/stdlib-js/stdlib/pull/16474) _(by Philipp Burckhardt)_
@@ -85,9 +86,10 @@ A total of 2 issues were closed in this release:
 
 ### Contributors
 
-A total of 5 people contributed to this release. Thank you to the following contributors:
+A total of 6 people contributed to this release. Thank you to the following contributors:
 
 -   AKULA MANOJ
+-   Aftab Alam
 -   Athan Reines
 -   Jean Carlos Vargas
 -   Karan Anand
