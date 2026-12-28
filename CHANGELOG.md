@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-22)
+## Unreleased (2026-12-28)
 
 <section class="bug-fixes">
 
@@ -34,6 +34,7 @@ A total of 2 issues were closed in this release:
 
 <details>
 
+-   [`056890a`](https://github.com/stdlib-js/stdlib/commit/056890aa5d812e35c96e4c9f95890ed4fd7c64b9) - **chore:** clean-up [(#17969)](https://github.com/stdlib-js/stdlib/pull/17969) _(by Philipp Burckhardt)_
 -   [`0cc0a2b`](https://github.com/stdlib-js/stdlib/commit/0cc0a2b045250f9949f9f4be477356596afadf80) - **docs:** improve doctests for complex number instances in `constants/complex64/zero` [(#17735)](https://github.com/stdlib-js/stdlib/pull/17735) _(by Aftab Alam)_
 -   [`942eaea`](https://github.com/stdlib-js/stdlib/commit/942eaea758b25b61bf3bc69f591f94ec590f8c3e) - **chore:** clean-up [(#16745)](https://github.com/stdlib-js/stdlib/pull/16745) _(by Philipp Burckhardt)_
 -   [`78ad2fa`](https://github.com/stdlib-js/stdlib/commit/78ad2fa5dbb12ce808dec93197d5343745ff91b8) - **docs:** normalize trailing newlines in REPL help texts [(#16420)](https://github.com/stdlib-js/stdlib/pull/16420) _(by Philipp Burckhardt)_
