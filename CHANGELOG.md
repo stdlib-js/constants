@@ -4,12 +4,13 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-28)
+## Unreleased (2026-12-29)
 
 <section class="bug-fixes">
 
 ### Bug Fixes
 
+-   [`ac0d155`](https://github.com/stdlib-js/stdlib/commit/ac0d155920a31b8251b46697848f5f31e8da3518) - add missing exponent [(#17989)](https://github.com/stdlib-js/stdlib/pull/17989)
 -   [`fb5ec21`](https://github.com/stdlib-js/stdlib/commit/fb5ec210035434f3734e3e0c16f1b9365880eefa) - add parentheses to NaN macros [(#15676)](https://github.com/stdlib-js/stdlib/pull/15676)
 
 </section>
@@ -34,6 +35,7 @@ A total of 2 issues were closed in this release:
 
 <details>
 
+-   [`ac0d155`](https://github.com/stdlib-js/stdlib/commit/ac0d155920a31b8251b46697848f5f31e8da3518) - **fix:** add missing exponent [(#17989)](https://github.com/stdlib-js/stdlib/pull/17989) _(by Uday Gund)_
 -   [`056890a`](https://github.com/stdlib-js/stdlib/commit/056890aa5d812e35c96e4c9f95890ed4fd7c64b9) - **chore:** clean-up [(#17969)](https://github.com/stdlib-js/stdlib/pull/17969) _(by Philipp Burckhardt)_
 -   [`0cc0a2b`](https://github.com/stdlib-js/stdlib/commit/0cc0a2b045250f9949f9f4be477356596afadf80) - **docs:** improve doctests for complex number instances in `constants/complex64/zero` [(#17735)](https://github.com/stdlib-js/stdlib/pull/17735) _(by Aftab Alam)_
 -   [`942eaea`](https://github.com/stdlib-js/stdlib/commit/942eaea758b25b61bf3bc69f591f94ec590f8c3e) - **chore:** clean-up [(#16745)](https://github.com/stdlib-js/stdlib/pull/16745) _(by Philipp Burckhardt)_
@@ -87,7 +89,7 @@ A total of 2 issues were closed in this release:
 
 ### Contributors
 
-A total of 6 people contributed to this release. Thank you to the following contributors:
+A total of 7 people contributed to this release. Thank you to the following contributors:
 
 -   AKULA MANOJ
 -   Aftab Alam
@@ -95,6 +97,7 @@ A total of 6 people contributed to this release. Thank you to the following cont
 -   Jean Carlos Vargas
 -   Karan Anand
 -   Philipp Burckhardt
+-   Uday Gund
 
 </section>
 
